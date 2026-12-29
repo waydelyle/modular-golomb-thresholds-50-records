@@ -1,0 +1,15 @@
+# Compiled verification binaries and build artifacts
+clean_verifier
+verification/clean_verifier
+*.o
+*.out
+*.dSYM/
+
+# Uncompressed witness archive (committed compressed as witnesses/witnesses.txt.gz)
+witnesses/witnesses.txt
+
+# Archives and OS/editor files
+*.zip
+.DS_Store
+__pycache__/
+*.pyc

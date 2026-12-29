@@ -1,0 +1,29 @@
+{
+  "title": "Fifty Unconditional Gap-Free Modular Golomb Ruler Threshold World Records E_c(k) Across 25,587 Exhaustively Verified Witnesses",
+  "upload_type": "dataset",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)"
+    }
+  ],
+  "description": "Constructive, self-contained dataset establishing 50 strict improvements to the published upper bounds on the cyclic existence threshold E_c(k) for modular Golomb rulers (equivalently, cyclic symmetric configurations v_k) across orders k = 30, 34-36, and 38-83. The 50 records improve all 46 rows of Table 3 and 4 rows of Table 2 in Davydov, Faina, Giulietti, Marcugini, and Pambianco (Designs, Codes and Cryptography, 80(1):125-147, 2016, doi:10.1007/s10623-015-0070-x). For each improved order k, every integer modulus v in the closed interval [start, tail] is backed by an explicit verified witness (25,587 witnesses total: 25,537 finite witnesses and 50 infinite-tail witnesses), checking 110,851,838 ordered nonzero differences and 57,088,756 unordered sums (including diagonal) with zero collisions and zero modulus gaps. All 50 tail witnesses are valid ordinary Golomb rulers in Z with span L satisfying 2L + 1 = tail (slack = 0), certifying existence for every integer modulus v >= start unconditionally. Across the 50 orders, the sum of threshold reductions is 15,571 (k, v) pairs below prior published bounds (median reduction 249, mean 311.42, peak drop 847 at k = 81 from 11,396 to 10,549), reducing excess over k^2 - k + 1 by up to 20.45% (k = 57). Includes a standalone C++20 clean-room verifier with 8 hostile negative controls and SHA-256 checksums.",
+  "keywords": [
+    "modular Golomb rulers",
+    "cyclic symmetric configurations",
+    "Sidon sets",
+    "cyclic difference sets",
+    "existence threshold E_c(k)",
+    "combinatorial design theory",
+    "explicit witness dataset",
+    "C++20 verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1007/s10623-015-0070-x",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ]
+}
